@@ -79,7 +79,7 @@
     <text y="124" class="ln" style="animation-delay:1.3s"><tspan class="key">Langs     </tspan><tspan class="fg">python · bash</tspan></text>
     <text y="144" class="ln" style="animation-delay:1.36s"><tspan class="key">Infra     </tspan><tspan class="fg">ansible · docker · tailscale</tspan></text>
     <text y="164" class="ln" style="animation-delay:1.42s"><tspan class="key">Dotfiles  </tspan><tspan class="fg">stow-managed, forever WIP</tspan></text>
-    <text y="184" class="ln" style="animation-delay:1.48s"><tspan class="key">Interests </tspan><tspan class="fg">linux · space · </tspan><tspan class="acc">cybersecurity</tspan></text>
+    <text y="184" class="ln" style="animation-delay:1.48s"><tspan class="key">Interests </tspan><tspan class="fg">linux · space · </tspan><tspan class="ring">blue team 🛡</tspan></text>
     <text y="204" class="ln" style="animation-delay:1.54s"><tspan class="key">          </tspan><tspan class="fg">self-hosting · automation</tspan></text>
     <text y="224" class="ln" style="animation-delay:1.6s"><tspan class="key">Location  </tspan><tspan class="fg">~1 AU from the sun</tspan></text>
     <text y="244" class="ln" style="animation-delay:1.66s"><tspan class="key">Uptime    </tspan><tspan class="fg">since the first </tspan><tspan class="acc">sudo</tspan></text>
