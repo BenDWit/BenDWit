@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-label="Terminal running fastfetch for BenDWit: linux, space, self-hosting, automation">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; white-space: pre; }
+    .dim { fill: #5c6773; }
+    .fg { fill: #c9d1d9; }
+    .key { fill: #7aa2f7; font-weight: 700; }
+    .acc { fill: #ff9e64; }
+    .ring { fill: #7dcfff; }
+    .grn { fill: #9ece6a; }
+    .pur { fill: #bb9af7; }
+    .title { fill: #7f8b99; font-size: 12px; }
+    .ln { opacity: 0; animation: in .35s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .star { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- window -->
+  <rect x="0.5" y="0.5" width="879" height="469" rx="12" fill="#0b0e14" stroke="#1f2633"/>
+  <rect x="0.5" y="0.5" width="879" height="34" rx="12" fill="#121722"/>
+  <rect x="0.5" y="22" width="879" height="13" fill="#121722"/>
+  <circle cx="22" cy="18" r="6" fill="#f7768e"/>
+  <circle cx="42" cy="18" r="6" fill="#e0af68"/>
+  <circle cx="62" cy="18" r="6" fill="#9ece6a"/>
+  <text x="440" y="22" text-anchor="middle" class="title">ben@BenDWit: ~ — zsh — 3rd rock from the sun</text>
+
+  <!-- starfield -->
+  <g fill="#c9d1d9">
+    <circle class="star" cx="120" cy="70" r="1" style="animation-delay:.2s"/>
+    <circle class="star" cx="300" cy="95" r="1.2" style="animation-delay:1.1s"/>
+    <circle class="star" cx="610" cy="60" r="1" style="animation-delay:.7s"/>
+    <circle class="star" cx="820" cy="110" r="1.3" style="animation-delay:2.1s"/>
+    <circle class="star" cx="760" cy="300" r="1" style="animation-delay:1.6s"/>
+    <circle class="star" cx="845" cy="390" r="1.1" style="animation-delay:.4s"/>
+    <circle class="star" cx="40" cy="330" r="1.2" style="animation-delay:2.5s"/>
+    <circle class="star" cx="230" cy="380" r="1" style="animation-delay:1.3s"/>
+    <circle class="star" cx="520" cy="420" r="1" style="animation-delay:.9s"/>
+    <circle class="star" cx="690" cy="200" r="1" style="animation-delay:1.9s"/>
+  </g>
+
+  <!-- prompt -->
+  <text x="24" y="66" class="ln" style="animation-delay:.1s"><tspan class="grn">ben@BenDWit</tspan><tspan class="fg"> ~ </tspan><tspan class="pur">❯</tspan><tspan class="fg"> fastfetch</tspan></text>
+
+  <!-- ascii planet -->
+  <g transform="translate(24 104)">
+    <text y="0"   class="ln dim" style="animation-delay:.3s">                 .        *</text>
+    <text y="20"  class="ln" style="animation-delay:.36s"><tspan class="dim">        *     </tspan><tspan class="acc">_..----.._</tspan><tspan class="dim">        .</tspan></text>
+    <text y="40"  class="ln acc" style="animation-delay:.42s">            .' .  '   . '.</text>
+    <text y="60"  class="ln" style="animation-delay:.48s"><tspan class="dim">    .      </tspan><tspan class="acc">/ '   .  '   . \</tspan></text>
+    <text y="80"  class="ln" style="animation-delay:.54s"><tspan class="ring">  ====----</tspan><tspan class="acc">|  .  '   .   '  |</tspan><tspan class="ring">----====</tspan></text>
+    <text y="100" class="ln" style="animation-delay:.6s"><tspan class="ring"> =====-----</tspan><tspan class="acc">\ ' .   '  .   /</tspan><tspan class="ring">-----=====</tspan></text>
+    <text y="120" class="ln" style="animation-delay:.66s"><tspan class="ring">  ====------</tspan><tspan class="acc">'._  .  '  _.'</tspan><tspan class="ring">------====</tspan></text>
+    <text y="140" class="ln" style="animation-delay:.72s"><tspan class="dim">        +       </tspan><tspan class="acc">''----''</tspan><tspan class="dim">      *</tspan></text>
+    <text y="160" class="ln dim" style="animation-delay:.78s">     .                  .</text>
+    <text y="200" class="ln dim" style="animation-delay:.84s">   // linux at heart.</text>
+    <text y="220" class="ln dim" style="animation-delay:.9s">   // head in orbit.</text>
+  </g>
+
+  <!-- orbiting satellite -->
+  <g opacity="0" style="animation: in .5s 1s forwards">
+    <path id="orbit" d="M 46 180 a 150 26 0 1 0 300 0 a 150 26 0 1 0 -300 0" fill="none" stroke="#7dcfff" stroke-opacity=".12" stroke-dasharray="2 5"/>
+    <g>
+      <rect x="-5" y="-2" width="10" height="4" fill="#7dcfff"/>
+      <rect x="-1.5" y="-3.5" width="3" height="7" fill="#c9d1d9"/>
+      <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#orbit"/></animateMotion>
+    </g>
+  </g>
+
+  <!-- info -->
+  <g transform="translate(400 104)">
+    <text y="0"   class="ln" style="animation-delay:1.0s"><tspan class="grn" font-weight="700">ben</tspan><tspan class="fg">@</tspan><tspan class="grn" font-weight="700">BenDWit</tspan></text>
+    <text y="20"  class="ln dim" style="animation-delay:1.06s">───────────────────────────────────────────</text>
+    <text y="44"  class="ln" style="animation-delay:1.09s"><tspan class="key">Role      </tspan><tspan class="fg">system engineer @ </tspan><tspan class="grn">MintyHosting</tspan></text>
+    <text y="64"  class="ln" style="animation-delay:1.12s"><tspan class="key">OS        </tspan><tspan class="fg">linux at heart 🐧</tspan></text>
+    <text y="84"  class="ln" style="animation-delay:1.18s"><tspan class="key">Shell     </tspan><tspan class="fg">zsh</tspan></text>
+    <text y="104"  class="ln" style="animation-delay:1.24s"><tspan class="key">Editor    </tspan><tspan class="fg">neovim</tspan></text>
+    <text y="124" class="ln" style="animation-delay:1.3s"><tspan class="key">Langs     </tspan><tspan class="fg">python · bash</tspan></text>
+    <text y="144" class="ln" style="animation-delay:1.36s"><tspan class="key">Infra     </tspan><tspan class="fg">ansible · docker · tailscale</tspan></text>
+    <text y="164" class="ln" style="animation-delay:1.42s"><tspan class="key">Dotfiles  </tspan><tspan class="fg">stow-managed, forever WIP</tspan></text>
+    <text y="184" class="ln" style="animation-delay:1.48s"><tspan class="key">Interests </tspan><tspan class="fg">linux · space · self-hosting</tspan></text>
+    <text y="204" class="ln" style="animation-delay:1.54s"><tspan class="key">          </tspan><tspan class="fg">automation (and its failures)</tspan></text>
+    <text y="224" class="ln" style="animation-delay:1.6s"><tspan class="key">Location  </tspan><tspan class="fg">~1 AU from the sun</tspan></text>
+    <text y="244" class="ln" style="animation-delay:1.66s"><tspan class="key">Uptime    </tspan><tspan class="fg">since the first </tspan><tspan class="acc">sudo</tspan></text>
+    <g class="ln" style="animation-delay:1.75s" transform="translate(0 264)">
+      <rect x="0"   width="26" height="14" fill="#15161e"/>
+      <rect x="26"  width="26" height="14" fill="#f7768e"/>
+      <rect x="52"  width="26" height="14" fill="#9ece6a"/>
+      <rect x="78"  width="26" height="14" fill="#e0af68"/>
+      <rect x="104" width="26" height="14" fill="#7aa2f7"/>
+      <rect x="130" width="26" height="14" fill="#bb9af7"/>
+      <rect x="156" width="26" height="14" fill="#7dcfff"/>
+      <rect x="182" width="26" height="14" fill="#c9d1d9"/>
+    </g>
+  </g>
+
+  <!-- typed command -->
+  <defs>
+    <clipPath id="type">
+      <rect x="0" y="400" height="30" width="0">
+        <animate attributeName="width" from="0" to="880" dur="2.2s" begin="2.2s" fill="freeze" calcMode="discrete"
+          values="0;150;159;167;176;184;193;201;209;218;226;235;243;252;260;268;277;285;294;302;311;319;327;336;344;353;361;370;378;386;395;403;412;420;429;437;446;454;462;471;479;488;880"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="24" y="420" class="ln" style="animation-delay:2s"><tspan class="grn">ben@BenDWit</tspan><tspan class="fg"> ~ </tspan><tspan class="pur">❯</tspan></text>
+  <text x="24" y="420" clip-path="url(#type)"><tspan class="fg" fill-opacity="0">ben@BenDWit ~ ❯</tspan><tspan class="fg"> ./launch --target=mars --dry-run=false</tspan></text>
+  <text x="24" y="444" class="ln" style="animation-delay:4.3s"><tspan class="dim">  ↳ </tspan><tspan class="acc">T-minus 3… 2… 1…</tspan><tspan class="grn"> liftoff 🚀</tspan><tspan class="fg"> </tspan><tspan class="fg cur">█</tspan></text>
+</svg>
