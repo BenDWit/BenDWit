@@ -55,10 +55,6 @@ $ ground-control --status          # last sync 2026-12-11 15:51 UTC
 
 > *"The Earth is the cradle of humanity, but one cannot remain in the cradle forever."*
 > — Konstantin Tsiolkovsky
-
-> *"Talk is cheap. Show me the code."*
-> — Linus Torvalds
-
 </details>
 
 <p align="center"><sub><code>exit 0</code> · thanks for stopping by the launch pad</sub></p>
