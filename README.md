@@ -33,21 +33,21 @@ wazuh       alloy
 
 <!-- MISSION-LOG:START -->
 ```text
-$ ground-control --status          # last sync 2026-12-12 22:07 UTC
+$ ground-control --status          # last sync 2026-12-13 21:30 UTC
 
   humans in orbit right now ....... 12
 
   NEXT LAUNCHES
+       T-4h  Falcon 9 Block 5 · USSF-321                   [Go]
+             └─ Vandenberg SFB
+       T-9h  Long March 12 · SatNet LEO Group TBD?         [Go]
+             └─ Wenchang Space Launch Site
       T-14h  Electron · BlackSky Gen-3 6                   [Go]
              └─ Rocket Lab Launch Complex 1
-    T-1d 2h  Falcon 9 Block 5 · USSF-321                   [Go]
-             └─ Vandenberg SFB
-    T-1d 9h  Long March 12 · SatNet LEO Group TBD?         [Go]
-             └─ Wenchang Space Launch Site
+    T-1d 5h  Kinetica 1 · Unknown Payload                  [Go]
+             └─ Haiyang Oriental Spaceport
    T-1d 19h  HASTE · Blizzard                              [Go]
              └─ Wallops Flight Facility
-    T-2d 5h  Kinetica 1 · Unknown Payload                  [Go]
-             └─ Haiyang Oriental Spaceport
 ```
 <!-- MISSION-LOG:END -->
 
