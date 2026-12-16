@@ -15,7 +15,7 @@
 | 🐧 **Linux** | `/home` is where the heart is | distro-hopping, dotfiles, ricing a terminal until it's just right |
 | 🚀 **Space** | looking up, a lot | launches, orbital mechanics, anything with a countdown |
 | 🛡️ **Cybersecurity** | blue team, always watching | wazuh, hand-written alloy rules, turning noisy logs into alerts that actually matter |
-| 🏠 **Self-hosting** | my cloud is a closet | docker, tailscale, a rack of things that *should* stay up |
+| 🏠 **Self-hosting** |  cloud in a closet | docker, tailscale, a rack of things that *should* stay up |
 | 🤖 **Automation** | if I did it twice, it's a playbook | ansible, scripts, and the times it all went sideways |
 
 ### `$ ls /usr/local/bin/favorites`
