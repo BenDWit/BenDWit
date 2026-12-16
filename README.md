@@ -33,21 +33,21 @@ wazuh       alloy
 
 <!-- MISSION-LOG:START -->
 ```text
-$ ground-control --status          # last sync 2026-12-16 02:17 UTC
+$ ground-control --status          # last sync 2026-12-16 17:11 UTC
 
   humans in orbit right now ....... 12
 
   NEXT LAUNCHES
-      T-57m  Kinetica 1 · Unknown Payload                  [Go]
-             └─ Haiyang Oriental Spaceport
-      T-15h  HASTE · Blizzard                              [Go]
+      T-18m  HASTE · Blizzard                              [Go]
              └─ Wallops Flight Facility
-    T-1d 0h  Falcon 9 Block 5 · USSF-491                   [Go]
+       T-9h  Falcon 9 Block 5 · USSF-491                   [Go]
              └─ Vandenberg SFB
-   T-1d 22h  Ariane 62 · Metop-SG B1                       [Go]
+    T-1d 7h  Ariane 62 · Metop-SG B1                       [Go]
              └─ Guiana Space Centre
-   T-2d 14h  Long March 6A · Unknown Payload               [Go]
+   T-1d 23h  Long March 6A · Unknown Payload               [Go]
              └─ Taiyuan Satellite Launch Center
+   T-2d 15h  Falcon 9 Block 5 · Amazon Leo (LF-04)         [Go]
+             └─ Cape Canaveral SFS
 ```
 <!-- MISSION-LOG:END -->
 
