@@ -33,21 +33,21 @@ wazuh       alloy
 
 <!-- MISSION-LOG:START -->
 ```text
-$ ground-control --status          # last sync 2026-12-19 11:59 UTC
+$ ground-control --status          # last sync 2026-12-20 12:09 UTC
 
   humans in orbit right now ....... 12
 
   NEXT LAUNCHES
-      T-12h  Ariane 62 · Metop-SG B1                       [Go]
-             └─ Guiana Space Centre
-    T-1d 8h  Falcon 9 Block 5 · Starlink Group 15-21       [Go]
+       T-8h  Falcon 9 Block 5 · Starlink Group 15-21       [Go]
              └─ Vandenberg SFB
-    T-1d 9h  Starship · Starlink Group 31-3 (Starship Fli  [Go]
+       T-8h  Starship · Starlink Group 31-3 (Starship Fli  [Go]
              └─ SpaceX Starbase
-   T-1d 12h  Long March 8A · SatNet LEO Group TBD?         [Go]
+      T-12h  Long March 8A · SatNet LEO Group TBD?         [Go]
              └─ Wenchang Space Launch Site
-    T-2d 6h  Kuaizhou 11 · Unknown Payload                 [Go]
+    T-1d 6h  Kuaizhou 11 · Unknown Payload                 [Go]
              └─ Jiuquan Satellite Launch Center
+   T-1d 12h  Ariane 62 · Metop-SG B1                       [Go]
+             └─ Guiana Space Centre
 ```
 <!-- MISSION-LOG:END -->
 
