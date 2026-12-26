@@ -33,21 +33,21 @@ wazuh       alloy
 
 <!-- MISSION-LOG:START -->
 ```text
-$ ground-control --status          # last sync 2026-12-25 13:42 UTC
+$ ground-control --status          # last sync 2026-12-26 12:57 UTC
 
   humans in orbit right now ....... 12
 
   NEXT LAUNCHES
-      T-21h  Long March 4B · Unknown Payload               [Go]
-             └─ Jiuquan Satellite Launch Center
-    T-1d 5h  Falcon 9 Block 5 · Starlink Group 15-21       [Go]
+       T-7h  Falcon 9 Block 5 · Starlink Group 15-21       [Go]
              └─ Vandenberg SFB
-   T-1d 11h  Smart Dragon 3 · Geely Constellation Group 0  [Go]
+      T-11h  Smart Dragon 3 · Geely Constellation Group 0  [Go]
              └─ Haiyang Oriental Spaceport
-   T-1d 22h  Electron · BlackSky Gen-3 7                   [Go]
+      T-23h  Electron · BlackSky Gen-3 7                   [Go]
              └─ Rocket Lab Launch Complex 1
-   T-2d 20h  Vega-C · IRIDE 1                              [Go]
+   T-1d 20h  Vega-C · IRIDE 1                              [Go]
              └─ Guiana Space Centre
+   T-3d 12h  Falcon 9 Block 5 · USSF-494                   [Go]
+             └─ Vandenberg SFB
 ```
 <!-- MISSION-LOG:END -->
 
