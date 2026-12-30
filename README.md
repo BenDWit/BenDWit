@@ -33,20 +33,20 @@ wazuh       alloy
 
 <!-- MISSION-LOG:START -->
 ```text
-$ ground-control --status          # last sync 2026-12-29 14:58 UTC
+$ ground-control --status          # last sync 2026-12-30 14:16 UTC
 
   humans in orbit right now ....... 12
 
   NEXT LAUNCHES
-      T-10h  Falcon 9 Block 5 · USSF-494                   [Go]
+    T-4d 9h  Falcon 9 Block 5 · USSF-494                   [Go]
              └─ Vandenberg SFB
-    T-4d 2h  Falcon 9 Block 5 · Starlink Group 15-19       [Go]
-             └─ Vandenberg SFB
-   T-12d 8h  H3-30 · IGS Optical Time Diversification 1    [Go]
+   T-11d 8h  H3-30 · IGS Optical Time Diversification 1    [Go]
              └─ Tanegashima Space Center
-  T-17d 23h  Long March 12 · SatNet LEO Group TBD?         [TBC]
+   T-13d 4h  Falcon 9 Block 5 · NROL-159                   [Go]
+             └─ Vandenberg SFB
+  T-16d 23h  Long March 12 · SatNet LEO Group TBD?         [TBC]
              └─ Wenchang Space Launch Site
-   T-21d 4h  Atlas V N22 · Starliner-1                     [TBC]
+   T-20d 5h  Atlas V N22 · Starliner-1                     [Go]
              └─ Cape Canaveral SFS
 ```
 <!-- MISSION-LOG:END -->
